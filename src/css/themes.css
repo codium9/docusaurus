@@ -14,14 +14,6 @@ html[data-site-theme='cerulean'] {
   --ifm-footer-background-color: #e9f5fc;
   --navbar-fg: #fff;
 }
-html[data-site-theme='litera'] {
-  --ifm-color-primary: #4582ec;
-  --ifm-background-color: #fff;
-  --ifm-font-color-base: #343a40;
-  --ifm-heading-color: #343a40;
-  --ifm-navbar-background-color: #fff;
-  --ifm-footer-background-color: #f7f7f9;
-}
 html[data-site-theme='sandstone'] {
   --ifm-color-primary: #325d88;
   --ifm-background-color: #fff;
@@ -47,15 +39,6 @@ html[data-site-theme='united'] {
   --ifm-heading-color: #333;
   --ifm-navbar-background-color: #e95420;
   --ifm-footer-background-color: #f7f7f7;
-  --navbar-fg: #fff;
-}
-html[data-site-theme='yeti'] {
-  --ifm-color-primary: #008cba;
-  --ifm-background-color: #fff;
-  --ifm-font-color-base: #222;
-  --ifm-heading-color: #222;
-  --ifm-navbar-background-color: #333;
-  --ifm-footer-background-color: #f6f6f6;
   --navbar-fg: #fff;
 }
 html[data-site-theme='zephyr'] {
@@ -157,7 +140,6 @@ html[data-site-theme='cerulean'] .navbar .header-github-link::before,
 html[data-site-theme='sandstone'] .navbar .header-github-link::before,
 html[data-site-theme='spacelab'] .navbar .header-github-link::before,
 html[data-site-theme='united'] .navbar .header-github-link::before,
-html[data-site-theme='yeti'] .navbar .header-github-link::before,
 html[data-site-theme='zephyr'] .navbar .header-github-link::before { filter: invert(1); }
 
 /* Sélecteur de thème */
