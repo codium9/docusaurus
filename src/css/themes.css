@@ -23,27 +23,6 @@ html[data-site-theme='flatly'] {
   --ifm-footer-background-color: #ecf0f1;
   --navbar-fg: #fff;
 }
-html[data-site-theme='journal'] {
-  --ifm-color-primary: #eb6864;
-  --ifm-background-color: #fff;
-  --ifm-font-color-base: #222;
-  --ifm-heading-color: #222;
-  --ifm-heading-font-family: 'News Cycle', 'Arial Narrow', Arial, sans-serif;
-  --ifm-navbar-background-color: #fff;
-  --ifm-footer-background-color: #f8f9fa;
-}
-html[data-site-theme='lux'] {
-  --ifm-color-primary: #1a1a1a;
-  --ifm-background-color: #fff;
-  --ifm-font-color-base: #55595c;
-  --ifm-heading-color: #1a1a1a;
-  --ifm-heading-font-weight: 600;
-  --ifm-navbar-background-color: #fff;
-  --ifm-footer-background-color: #f7f7f9;
-}
-html[data-site-theme='lux'] h1,
-html[data-site-theme='lux'] h2,
-html[data-site-theme='lux'] h3 { text-transform: uppercase; letter-spacing: 3px; }
 html[data-site-theme='minty'] {
   --ifm-color-primary: #5aab94;
   --ifm-background-color: #fff;
@@ -52,6 +31,24 @@ html[data-site-theme='minty'] {
   --ifm-navbar-background-color: #78c2ad;
   --ifm-footer-background-color: #fdf1f1;
   --navbar-fg: #fff;
+}
+html[data-site-theme='pulse'] {
+  --ifm-color-primary: #593196;
+  --ifm-background-color: #fff;
+  --ifm-font-color-base: #444;
+  --ifm-heading-color: #17141f;
+  --ifm-navbar-background-color: #593196;
+  --ifm-footer-background-color: #f4f1f9;
+  --navbar-fg: #fff;
+}
+html[data-site-theme='sandstone'] {
+  --ifm-color-primary: #325d88;
+  --ifm-background-color: #fff;
+  --ifm-font-color-base: #3e3f3a;
+  --ifm-heading-color: #3e3f3a;
+  --ifm-navbar-background-color: #3e3f3a;
+  --ifm-footer-background-color: #f8f5f0;
+  --navbar-fg: #f8f5f0;
 }
 html[data-site-theme='united'] {
   --ifm-color-primary: #e95420;
@@ -151,6 +148,8 @@ html[data-site-theme] .navbar-sidebar .navbar__link { color: var(--ifm-font-colo
 html[data-site-theme='cerulean'] .navbar .header-github-link::before,
 html[data-site-theme='flatly'] .navbar .header-github-link::before,
 html[data-site-theme='minty'] .navbar .header-github-link::before,
+html[data-site-theme='pulse'] .navbar .header-github-link::before,
+html[data-site-theme='sandstone'] .navbar .header-github-link::before,
 html[data-site-theme='united'] .navbar .header-github-link::before { filter: invert(1); }
 
 /* Sélecteur de thème */

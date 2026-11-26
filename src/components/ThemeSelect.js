@@ -3,19 +3,19 @@ import { useColorMode } from '@docusaurus/theme-common';
 
 // id = valeur de data-site-theme (voir src/css/themes.css), dark = mode Docusaurus associé
 export const THEMES = [
-  { id: 'light', label: 'Clair', dark: false },
-  { id: 'dark', label: 'Sombre', dark: true },
-  { id: 'cerulean', label: 'Cerulean', dark: false },
-  { id: 'flatly', label: 'Flatly', dark: false },
-  { id: 'journal', label: 'Journal', dark: false },
-  { id: 'lux', label: 'Lux', dark: false },
-  { id: 'minty', label: 'Minty', dark: false },
-  { id: 'united', label: 'United', dark: false },
-  { id: 'cyborg', label: 'Cyborg', dark: true },
-  { id: 'darkly', label: 'Darkly', dark: true },
-  { id: 'slate', label: 'Slate', dark: true },
-  { id: 'solar', label: 'Solar', dark: true },
-  { id: 'superhero', label: 'Superhero', dark: true },
+  { id: 'light', label: 'Clair', icon: '☀️', dark: false },
+  { id: 'dark', label: 'Sombre', icon: '🌙', dark: true },
+  { id: 'cerulean', label: 'Cerulean', icon: '🌊', dark: false },
+  { id: 'flatly', label: 'Flatly', icon: '📐', dark: false },
+  { id: 'minty', label: 'Minty', icon: '🌿', dark: false },
+  { id: 'pulse', label: 'Pulse', icon: '💓', dark: false },
+  { id: 'sandstone', label: 'Sandstone', icon: '🏜️', dark: false },
+  { id: 'united', label: 'United', icon: '🤝', dark: false },
+  { id: 'cyborg', label: 'Cyborg', icon: '🤖', dark: true },
+  { id: 'darkly', label: 'Darkly', icon: '🦇', dark: true },
+  { id: 'slate', label: 'Slate', icon: '🪨', dark: true },
+  { id: 'solar', label: 'Solar', icon: '🌞', dark: true },
+  { id: 'superhero', label: 'Superhero', icon: '🦸', dark: true },
 ];
 
 export default function ThemeSelect({ mobile }) {
@@ -44,7 +44,7 @@ export default function ThemeSelect({ mobile }) {
       onChange={onChange}>
       {THEMES.map((t) => (
         <option key={t.id} value={t.id}>
-          {t.dark ? '🌙' : '☀️'} {t.label}
+          {t.icon} {t.label}
         </option>
       ))}
     </select>
