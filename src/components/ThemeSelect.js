@@ -6,16 +6,17 @@ export const THEMES = [
   { id: 'light', label: 'Clair', icon: '☀️', dark: false },
   { id: 'dark', label: 'Sombre', icon: '🌙', dark: true },
   { id: 'cerulean', label: 'Cerulean', icon: '🌊', dark: false },
-  { id: 'flatly', label: 'Flatly', icon: '📐', dark: false },
-  { id: 'minty', label: 'Minty', icon: '🌿', dark: false },
-  { id: 'pulse', label: 'Pulse', icon: '💓', dark: false },
+  { id: 'litera', label: 'Litera', icon: '📚', dark: false },
   { id: 'sandstone', label: 'Sandstone', icon: '🏜️', dark: false },
+  { id: 'spacelab', label: 'Spacelab', icon: '🚀', dark: false },
   { id: 'united', label: 'United', icon: '🤝', dark: false },
-  { id: 'cyborg', label: 'Cyborg', icon: '🤖', dark: true },
+  { id: 'yeti', label: 'Yeti', icon: '🏔️', dark: false },
+  { id: 'zephyr', label: 'Zephyr', icon: '🌬️', dark: false },
   { id: 'darkly', label: 'Darkly', icon: '🦇', dark: true },
   { id: 'slate', label: 'Slate', icon: '🪨', dark: true },
   { id: 'solar', label: 'Solar', icon: '🌞', dark: true },
   { id: 'superhero', label: 'Superhero', icon: '🦸', dark: true },
+  { id: 'vapor', label: 'Vapor', icon: '🌫️', dark: true },
 ];
 
 export default function ThemeSelect({ mobile }) {
