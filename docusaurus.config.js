@@ -14,6 +14,9 @@ const config = {
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
 
+  // Applique le thème mémorisé avant le rendu (évite le flash)
+  scripts: [{ src: '/js/site-theme.js', async: false }],
+
   plugins: [
     [
       require.resolve('@easyops-cn/docusaurus-search-local'),
@@ -37,7 +40,7 @@ const config = {
           showReadingTime: true,
         },
         theme: {
-          customCss: require.resolve('./src/css/custom.css'),
+          customCss: [require.resolve('./src/css/custom.css'), require.resolve('./src/css/themes.css')],
         },
       }),
     ],
@@ -46,6 +49,8 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
+      // Le sélecteur de thème remplace le bouton clair/sombre
+      colorMode: { disableSwitch: true, respectPrefersColorScheme: false },
       navbar: {
         title: '',
         logo: {
@@ -55,6 +60,7 @@ const config = {
         items: [
           { type: 'docSidebar', sidebarId: 'tutorialSidebar', position: 'left', label: '🎯Wiki' },
           { to: '/blog', label: '📝Blog', position: 'left' },
+          { type: 'custom-themeSelect', position: 'right' },
           { href: 'https://github.com/codium9/docusaurus', position: 'right', className: 'header-github-link', 'aria-label': 'GitHub' },
         ],
       },

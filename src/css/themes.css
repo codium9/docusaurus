@@ -1,0 +1,165 @@
+/*
+ * Thèmes inspirés de Bootswatch (palettes Bootstrap), appliqués via
+ * <html data-site-theme="…"> (voir src/components/ThemeSelect.js).
+ * Chaque thème redéfinit fond, texte, titres, liens, navbar et footer.
+ */
+
+/* ---------- Clairs ---------- */
+html[data-site-theme='cerulean'] {
+  --ifm-color-primary: #2fa4e7;
+  --ifm-background-color: #fff;
+  --ifm-font-color-base: #495057;
+  --ifm-heading-color: #317eac;
+  --ifm-navbar-background-color: #2fa4e7;
+  --ifm-footer-background-color: #e9f5fc;
+  --navbar-fg: #fff;
+}
+html[data-site-theme='flatly'] {
+  --ifm-color-primary: #18bc9c;
+  --ifm-background-color: #fff;
+  --ifm-font-color-base: #212529;
+  --ifm-heading-color: #2c3e50;
+  --ifm-navbar-background-color: #2c3e50;
+  --ifm-footer-background-color: #ecf0f1;
+  --navbar-fg: #fff;
+}
+html[data-site-theme='journal'] {
+  --ifm-color-primary: #eb6864;
+  --ifm-background-color: #fff;
+  --ifm-font-color-base: #222;
+  --ifm-heading-color: #222;
+  --ifm-heading-font-family: 'News Cycle', 'Arial Narrow', Arial, sans-serif;
+  --ifm-navbar-background-color: #fff;
+  --ifm-footer-background-color: #f8f9fa;
+}
+html[data-site-theme='lux'] {
+  --ifm-color-primary: #1a1a1a;
+  --ifm-background-color: #fff;
+  --ifm-font-color-base: #55595c;
+  --ifm-heading-color: #1a1a1a;
+  --ifm-heading-font-weight: 600;
+  --ifm-navbar-background-color: #fff;
+  --ifm-footer-background-color: #f7f7f9;
+}
+html[data-site-theme='lux'] h1,
+html[data-site-theme='lux'] h2,
+html[data-site-theme='lux'] h3 { text-transform: uppercase; letter-spacing: 3px; }
+html[data-site-theme='minty'] {
+  --ifm-color-primary: #5aab94;
+  --ifm-background-color: #fff;
+  --ifm-font-color-base: #5a5a5a;
+  --ifm-heading-color: #5a5a5a;
+  --ifm-navbar-background-color: #78c2ad;
+  --ifm-footer-background-color: #fdf1f1;
+  --navbar-fg: #fff;
+}
+html[data-site-theme='united'] {
+  --ifm-color-primary: #e95420;
+  --ifm-background-color: #fff;
+  --ifm-font-color-base: #333;
+  --ifm-heading-color: #333;
+  --ifm-navbar-background-color: #e95420;
+  --ifm-footer-background-color: #f7f7f7;
+  --navbar-fg: #fff;
+}
+
+/* ---------- Sombres (data-theme='dark' est posé en parallèle) ---------- */
+html[data-site-theme='cyborg'] {
+  --ifm-color-primary: #2a9fd6;
+  --ifm-background-color: #060606;
+  --ifm-background-surface-color: #222;
+  --ifm-font-color-base: #adafae;
+  --ifm-heading-color: #fff;
+  --ifm-navbar-background-color: #222;
+  --ifm-footer-background-color: #111;
+  --ifm-code-background: #1a1a1a;
+  --navbar-fg: #fff;
+}
+html[data-site-theme='darkly'] {
+  --ifm-color-primary: #00bc8c;
+  --ifm-background-color: #222;
+  --ifm-background-surface-color: #303030;
+  --ifm-font-color-base: #fff;
+  --ifm-heading-color: #fff;
+  --ifm-navbar-background-color: #375a7f;
+  --ifm-footer-background-color: #303030;
+  --ifm-code-background: #303030;
+  --navbar-fg: #fff;
+}
+html[data-site-theme='slate'] {
+  --ifm-color-primary: #c8c8c8;
+  --ifm-background-color: #272b30;
+  --ifm-background-surface-color: #32383e;
+  --ifm-font-color-base: #aaa;
+  --ifm-heading-color: #fff;
+  --ifm-navbar-background-color: #3a3f44;
+  --ifm-footer-background-color: #1c1e22;
+  --ifm-code-background: #1c1e22;
+  --navbar-fg: #fff;
+}
+html[data-site-theme='solar'] {
+  --ifm-color-primary: #b58900;
+  --ifm-background-color: #002b36;
+  --ifm-background-surface-color: #073642;
+  --ifm-font-color-base: #839496;
+  --ifm-heading-color: #93a1a1;
+  --ifm-navbar-background-color: #073642;
+  --ifm-footer-background-color: #073642;
+  --ifm-code-background: #073642;
+  --navbar-fg: #93a1a1;
+}
+html[data-site-theme='superhero'] {
+  --ifm-color-primary: #df6919;
+  --ifm-background-color: #2b3e50;
+  --ifm-background-surface-color: #4e5d6c;
+  --ifm-font-color-base: #ebebeb;
+  --ifm-heading-color: #fff;
+  --ifm-navbar-background-color: #4e5d6c;
+  --ifm-footer-background-color: #4e5d6c;
+  --ifm-code-background: #20303f;
+  --navbar-fg: #ebebeb;
+}
+
+/* ---------- Règles communes à tous les thèmes Bootswatch ---------- */
+html[data-site-theme]:not([data-site-theme='light'], [data-site-theme='dark']) {
+  /* Nuances dérivées de la couleur principale (Infima les attend toutes) */
+  --ifm-color-primary-dark: color-mix(in srgb, var(--ifm-color-primary) 90%, black);
+  --ifm-color-primary-darker: color-mix(in srgb, var(--ifm-color-primary) 85%, black);
+  --ifm-color-primary-darkest: color-mix(in srgb, var(--ifm-color-primary) 70%, black);
+  --ifm-color-primary-light: color-mix(in srgb, var(--ifm-color-primary) 90%, white);
+  --ifm-color-primary-lighter: color-mix(in srgb, var(--ifm-color-primary) 85%, white);
+  --ifm-color-primary-lightest: color-mix(in srgb, var(--ifm-color-primary) 70%, white);
+  --ifm-menu-color: var(--ifm-font-color-base);
+  --ifm-toc-link-color: var(--ifm-font-color-base);
+  --ifm-footer-color: var(--ifm-font-color-base);
+  --ifm-footer-link-color: var(--ifm-font-color-base);
+  --ifm-footer-title-color: var(--ifm-heading-color);
+}
+
+/* Navbar foncée sur un thème : texte, icônes et burger en clair */
+html[data-site-theme] .navbar {
+  --ifm-navbar-link-color: var(--navbar-fg, var(--ifm-font-color-base));
+  --ifm-navbar-link-hover-color: var(--navbar-fg, var(--ifm-color-primary));
+  color: var(--ifm-navbar-link-color);
+}
+html[data-site-theme] .navbar__link--active { text-decoration: underline; text-underline-offset: 6px; }
+/* Le panneau mobile reprend le fond de page, pas celui de la navbar */
+html[data-site-theme] .navbar-sidebar { background-color: var(--ifm-background-color); color: var(--ifm-font-color-base); }
+html[data-site-theme] .navbar-sidebar .navbar__link { color: var(--ifm-font-color-base); }
+
+/* Icône GitHub : blanche dès que le texte de la navbar est clair */
+html[data-site-theme='cerulean'] .navbar .header-github-link::before,
+html[data-site-theme='flatly'] .navbar .header-github-link::before,
+html[data-site-theme='minty'] .navbar .header-github-link::before,
+html[data-site-theme='united'] .navbar .header-github-link::before { filter: invert(1); }
+
+/* Sélecteur de thème */
+.theme-select {
+  font: inherit;
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--ifm-global-radius);
+  border: 1px solid var(--ifm-color-emphasis-300);
+  background: var(--ifm-background-surface-color);
+  color: var(--ifm-font-color-base);
+  cursor: pointer;
+}
