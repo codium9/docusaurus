@@ -1,6 +1,10 @@
 ---
 title: Init
 sidebar_position: 4
+description: "systemd : lister les services et créer une unité de service (RedHat/CentOS)."
+tags: [linux, systemd]
+type: memo
+last_reviewed: 2026-12-11
 ---
 
 
@@ -13,7 +17,7 @@ systemctl list-dependencies
 ```bash
 vim /etc/systemd/system/gammu.service
 ```
-```bash
+```systemd
 	# Systemd unit file for Gammu
 	[Unit]
 	Description=Gammu SMS

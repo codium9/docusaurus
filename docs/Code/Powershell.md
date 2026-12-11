@@ -1,6 +1,10 @@
 ---
 title: Powershell
 sidebar_position: 3
+description: "Gérer les variables d'environnement en PowerShell : ajout, remplacement, suppression."
+tags: [scripting, powershell, windows]
+type: memo
+last_reviewed: 2026-12-11
 ---
 
 ### Variable d'environnement

@@ -1,6 +1,10 @@
 ---
 title: Vim
 sidebar_position: 7
+description: Réglages Vim et options du shell (set -e, pipefail, debug), éditeur par défaut, coloration.
+tags: [linux, shell]
+type: memo
+last_reviewed: 2026-12-11
 ---
 
 

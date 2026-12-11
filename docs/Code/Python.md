@@ -1,6 +1,10 @@
 ---
 title: Python
 sidebar_position: 4
+description: "Snippets Python : serveur HTTP rapide, écriture dans un fichier."
+tags: [scripting, python]
+type: memo
+last_reviewed: 2026-12-11
 ---
 
 
@@ -9,12 +13,12 @@ sidebar_position: 4
 
 Avec Python 2 : 
 
-```py
+```bash
 python -m SimpleHTTPServer port 
 ```
 
 Avec Python 3 : 
-```py
+```bash
 python -m http.server port 
 ```
 

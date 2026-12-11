@@ -1,6 +1,10 @@
 ---
 title: Terraform
 sidebar_position: 1
+description: "Terraform : conditions (booléen, string) et lecture d'une liste d'items depuis un fichier."
+tags: [terraform, iac]
+type: memo
+last_reviewed: 2026-12-11
 ---
 
 
@@ -40,7 +44,7 @@ Lien : [https://spacelift.io/blog/terraform-functions-expressions-loops](https:/
 
 Avec une liste d'item de type :
 
-```shell
+```text
 item1
 item2
 item3
@@ -49,7 +53,7 @@ item3
 
 Exemple lors la création d'objects à l'intérieur d'un bucket S3 de manière itérative (boucle "for_each")
 
-```tf
+```hcl
 resource "aws_s3_bucket_object" "chroot_folder_keep_file_input" {
   for_each = toset(compact((split("\n", file("../../environments/${var.aws_env}/${var.env}/${var.domaine}/data/exstream_domains.conf") ))))
   bucket   = "mmb-${var.domaine}-edit-exstream-${var.env}"

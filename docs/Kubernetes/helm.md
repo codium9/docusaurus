@@ -2,6 +2,9 @@
 title: Helm
 description: Commandes utiles pour gérer les charts et releases Helm
 sidebar_position: 2
+tags: [conteneurs, kubernetes, helm]
+type: memo
+last_reviewed: 2026-12-11
 ---
 
 ### Chercher une version précise d'un chart

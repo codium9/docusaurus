@@ -1,6 +1,10 @@
 ---
 title: Containers
 sidebar_position: 1
+description: "Commandes Docker courantes : lister, se connecter, logs, emplacement des logs, nettoyage du stockage."
+tags: [conteneurs, docker]
+type: memo
+last_reviewed: 2026-12-11
 ---
 
 

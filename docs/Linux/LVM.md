@@ -1,10 +1,14 @@
 ---
 title: LVM
 sidebar_position: 5
+description: "LVM : créer partition et PV, VG, LV, puis étendre ou manipuler un volume logique."
+tags: [linux, stockage]
+type: memo
+last_reviewed: 2026-12-11
 ---
 
 ### Créer une partition + PV associés
-```
+```text
 parted /dev/sdX
 
 (parted) print

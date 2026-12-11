@@ -1,6 +1,10 @@
 ---
 title: Tags
 sidebar_position: 1
+description: Supprimer en masse les tags Git locaux et distants.
+tags: [git]
+type: memo
+last_reviewed: 2026-12-11
 ---
 
 

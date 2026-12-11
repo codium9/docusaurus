@@ -1,31 +1,35 @@
 ---
 title: Windows
 sidebar_position: 1
+description: "Équivalents Windows (cmd/PowerShell) des commandes Unix : reboot, processus, ports, boucles, sed, substrings."
+tags: [windows, scripting]
+type: memo
+last_reviewed: 2026-12-11
 ---
 
 
 
 ### Dernier reboot 
 
-```bat
+```batch
 Net Statistics Server
 ```
   
 ### Lister un processus (Powershell version)
 
-```bat
+```powershell
 netstat -ano | Out-String -Stream | Select-String -Pattern 'PATTERN'
 ```
 
 ### Lister un processus par numéro de port
   
- ```bat
+ ```batch
  netstat -an | find /n <N° Port>
  ```
 
 ### Créer une boucle for pour renommer une liste de fichiers (Debut du fichier)
 
-```bat
+```batch
 @echo off
 setlocal enabledelayedexpansion
 
@@ -51,31 +55,31 @@ Remplacer le nombre dans la variable NEW pour tronquer un nombre de caractere pr
 
 
 - Trouver la ligne et la stocker en variable
-```bat
+```batch
 for /f "delims=" %%i in ('type %PATH%\%FILE% ^|find "LA_LIGNE"') do @set LIGNE=%%i
 ```
 
 - Modifier un champ dans la ligne (ACTIVE en SUSPEND)
-```bat
+```batch
 set LIGNE=%LIGNE:ACTIVE=SUSPEND%
 ```
 
 - Copier vers un fichier TMP , exclure la ligne à modifier, supprimer le fichier TMP
-```bat
+```batch
 Copy %PATH%\%FILE% %PATH%\%TMPFIC%
 Find /V "LA_LIGNE" <%PATH%\%TMPFIC%> %PATH%\%JOBFILE%
 Del %PATH%\%TMPFIC%
 ```
 
 - Inclure la ligne modifié dans le fichier
-```bat
+```batch
 echo %LIGNE%>> %PATH%\%FILE%
 ```
 
 
 ### Test fichier vide
 
-```bat
+```batch
 for /f %%i in ('echo %PATH%\Fichier.txt') do if %%~zi GTR 0 goto error
 ```
 
@@ -143,7 +147,7 @@ for /f %%i in ('echo %PATH%\Fichier.txt') do if %%~zi GTR 0 goto error
 ### Substring
 
 Dans le cas présent, mydate = 20140630 et my_year = 2014
-```bat
+```batch
 set my_date=%1
 set my_year=%my_date:~0,4%
 ```

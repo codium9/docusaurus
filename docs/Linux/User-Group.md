@@ -1,6 +1,10 @@
 ---
 title: User-Group
 sidebar_position: 6
+description: "Gestion des utilisateurs et groupes Linux : création, UID, groupe primaire, ajout en masse."
+tags: [linux]
+type: memo
+last_reviewed: 2026-12-11
 ---
 
 

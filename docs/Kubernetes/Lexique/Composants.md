@@ -2,6 +2,9 @@
 title: Composants Kubernetes
 description: Référence des composants Kubernetes
 sidebar_position: 2
+tags: [conteneurs, kubernetes]
+type: lexique
+last_reviewed: 2026-12-11
 ---
 
 ### Control Plane (Master)

@@ -1,6 +1,10 @@
 ---
 title: Crontab
 sidebar_position: 2
+description: Syntaxe et lecture d'une crontab.
+tags: [linux, planification]
+type: memo
+last_reviewed: 2026-12-11
 ---
 
 
@@ -24,19 +28,19 @@ Avec pour chaque unités de temps, le notations possible
 Exemple :
 
 **$ Toutes les 5 minutes**
-```
+```bash
 */5 * * * * /usr/bin/php /home/user1/scripts/test.php >> /dev/null
 ```
 **$ Tous les jours à 10h42**
-```
+```bash
 42 10 * * * /usr/bin/php /home/user1/scripts/test.php >> /dev/null
 ```
 **$ Tous les premiers mars à 12h15**
-```
+```bash
 15 12 1 3 * /usr/bin/php /home/user1/scripts/test.php >> /dev/null
 ```
 **$ Tous les lundis à 19h00**
-```
+```bash
 0 19 * * 1 /usr/bin/php /home/user1/scripts/test.php >> /dev/null
 ```
 

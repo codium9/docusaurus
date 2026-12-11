@@ -1,6 +1,10 @@
 ---
 title: Shell
 sidebar_position: 5
+description: "Aide-mémoire Bash : strict mode, redirections, variables, substitutions, tableaux, dictionnaires."
+tags: [scripting, shell, linux]
+type: memo
+last_reviewed: 2026-12-11
 ---
 
 
@@ -434,12 +438,12 @@ echo $? #RC après pipe
 
 ### AWK
 #### Supprimer les caractères ^M
-```
+```bash
 awk 'sub(/^M/, "");1' <ficsource> <ficmaj>
 ```
 
 #### Afficher champ selon séparateur
-```
+```bash
 awk -F"\t"  '{ print $56 }'
 ```
 
@@ -451,13 +455,13 @@ awk -F"\t"  '{ print $56 }'
 
 
 #### Remplacer EXPR par AWK
-```
+```bash
 awk 'BEGIN{print 1024 / 1000}'
 ```
 
 
 #### Selectioner la première ou la dernière ligne + imprimer un champ
-```
+```bash
 awk 'BEGIN{print $2}'
 awk 'END{print $2}'
 ```
@@ -540,13 +544,13 @@ readlink : permet le suivi des liens
 
 ### Find
 #### Renommer l'extension de plusieurs fichiers
-```
+```bash
 find . -name '*.mp4' | rename mp4 txt *
 ```
 
 
 #### Recherche récursive avec "mot-clé"
-```
+```bash
 find / -xdev -type f -exec grep -i toto {} /dev/null \;
 ```
 
@@ -570,18 +574,18 @@ find / -xdev -type f -exec grep -i toto {} /dev/null \;
 :::
 
 #### Purge de fichiers
-```
+```bash
 find . -type f -mtime +7 -name « *.trc » -exec rm -f {} \;
 find . -type f -mtime +2 -size xx -exec rm {}; avec xx = 10M ou 10K par ex 
 find . -type f -mtime +2 -name /*/backup/*/ -exec rm {};  (enlever les / )
 find . -type f -mtime +1 -exec rm
 ```
 #### Recherche "mot-clé" avec redirection log
-```
+```bash
 find . -type f -print | xargs grep -i « my_string_to_search »> /tmp/search.log 2>/dev/null;
 ```
 #### Recherche des fichiers sans arborescence répertoire
-```
+```bash
 find . -name '*.txt' -exec basename {} \;
 ```
 

@@ -26,6 +26,8 @@ const config = {
         docsRouteBasePath: '/docs',
       },
     ],
+    // Génère /llms.txt et /llms-full.txt pour les IA
+    require.resolve('./src/plugins/llms.js'),
   ],
 
   presets: [
@@ -35,6 +37,8 @@ const config = {
       ({
         docs: {
           sidebarPath: require.resolve('./sidebars.js'),
+          // Tags limités à docs/tags.yml
+          onInlineTags: 'throw',
         },
         blog: {
           showReadingTime: true,
@@ -67,6 +71,8 @@ const config = {
       prism: {
         theme: themes.github,
         darkTheme: themes.dracula,
+        // Langages absents du jeu Prism par défaut
+        additionalLanguages: ['bash', 'batch', 'hcl', 'ini', 'perl', 'powershell', 'systemd'],
       },
     }),
 };

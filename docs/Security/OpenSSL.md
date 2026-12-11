@@ -1,6 +1,10 @@
 ---
 title: OpenSSL
 sidebar_position: 1
+description: "OpenSSL : clés privée/publique, CSR, autorité de certification auto-signée, debug d'une connexion SSL."
+tags: [securite, ssl]
+type: memo
+last_reviewed: 2026-12-11
 ---
 
 
@@ -10,7 +14,7 @@ Lien utile:
 
 
 #### Liste des fichiers pris pour exemple
-```bash
+```text
 -rw-r--r-- 1 500000339 1049089 1706 mars  12 15:43 myprivatekey.rsa
 -rw-r--r-- 1 500000339 1049089  230 mars  12 15:44 csr.ini
 -rw-r--r-- 1 500000339 1049089  460 mars  12 15:47 myprivatekey.rsa.pub
@@ -20,7 +24,7 @@ Lien utile:
 
 
 #### Contenu de la configuration CSR
-```bash
+```ini
 [req]
 default_bits = 2048
 distinguished_name = dn

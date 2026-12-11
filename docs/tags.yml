@@ -1,0 +1,23 @@
+# Vocabulaire fermé des tags (onInlineTags: 'throw' dans docusaurus.config.js) :
+# un tag absent de ce fichier fait échouer le build.
+conteneurs: { label: Conteneurs, description: "Docker, Kubernetes et l'écosystème conteneurs" }
+curl: { label: curl }
+docker: { label: Docker }
+git: { label: Git }
+helm: { label: Helm }
+iac: { label: Infrastructure as Code }
+kubernetes: { label: Kubernetes }
+linux: { label: Linux }
+perl: { label: Perl }
+planification: { label: Planification, description: "Tâches planifiées (cron…)" }
+powershell: { label: PowerShell }
+python: { label: Python }
+reseau: { label: Réseau }
+scripting: { label: Scripting, description: "Langages de script et snippets" }
+securite: { label: Sécurité }
+shell: { label: Shell, description: "Bash et shells Unix" }
+ssl: { label: SSL/TLS }
+stockage: { label: Stockage }
+systemd: { label: systemd }
+terraform: { label: Terraform }
+windows: { label: Windows }

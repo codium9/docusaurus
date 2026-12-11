@@ -1,6 +1,10 @@
 ---
 title: Command
 sidebar_position: 1
+description: "Commandes Linux diverses : CPU, reboot, archives, test TCP, tunnel SSH, YUM, espace disque."
+tags: [linux]
+type: memo
+last_reviewed: 2026-12-11
 ---
 
 
@@ -106,7 +110,7 @@ Prérequis : Installer le package yum-downloadonly
 
 ### File System (visualisation)
 #### Création fichier avec masque défini
-```
+```bash
 umask 022
 ```
 

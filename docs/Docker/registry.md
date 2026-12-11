@@ -1,6 +1,10 @@
 ---
 title: Registry
 sidebar_position: 2
+description: "Authentifier Docker sur une registry : token base64 dans ~/.docker/config.json."
+tags: [conteneurs, docker]
+type: memo
+last_reviewed: 2026-12-11
 ---
 
 ### Paramétrage docker registry
@@ -10,7 +14,7 @@ read -p "Utilisateur : " user && read -sp "Mot de passe / Token : " pass && echo
 ```
 
 #### Renseigner le token dans le fichier `.docker/config.json`
-```bash
+```json
 {
   "auths": {
     "https://docker-registry.example.com": {

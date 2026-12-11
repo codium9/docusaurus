@@ -2,6 +2,9 @@
 title: API Kubernetes
 description: Référence des APIs Kubernetes
 sidebar_position: 1
+tags: [conteneurs, kubernetes]
+type: lexique
+last_reviewed: 2026-12-11
 ---
 
 ### Charge de travail (Workloads)

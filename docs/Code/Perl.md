@@ -1,13 +1,17 @@
 ---
 title: Perl
 sidebar_position: 2
+description: "Opérateurs Perl et snippets : recherche dans un tableau, doublons et uniques."
+tags: [scripting, perl]
+type: memo
+last_reviewed: 2026-12-11
 ---
 
 
 
 ### Perl operator  
 
-```perl
+```text
 Standard  Générique    Signification   Interpolation
         ''       q{}         Littérale            non
         ""      qq{}         Littérale            oui
