@@ -16,12 +16,13 @@ Conventions détaillées : voir AGENTS.md (versionné, commun à toutes les IA).
 - 2026-12-11 : pages renommées de .mdx en .md (aucun JSX utilisé ; meilleure compatibilité Obsidian / Basic Memory / outils ; URLs inchangées). .mdx réservé aux pages avec JSX.
 - 2026-12-14 : toutes les fins de ligne converties en LF (23 pages + favicon.svg étaient en CRLF ou mixtes, héritage d'une édition sous Windows) ; .gitattributes `* text=auto eol=lf` pour l'imposer.
 - 2026-12-14 : favicon déclaré dans docusaurus.config.js (absent, d'où l'icône manquante sous Firefox).
+- 2026-12-14 : skill global ~/.claude/skills/wiki-capture : « note dans le wiki » depuis n'importe quel projet → écrit ici, anonymisé (site public), sans git. wiki.git ajouté à permissions.additionalDirectories (~/.claude/settings.json).
 - Skills sauvegardés dans le dépôt privé codium9/skills (perso/ et etagere/), recopie manuelle.
 
 ## État actuel et points en suspens
 - L'utilisateur gère git lui-même (commits et push).
 - À faire : faire évoluer le skill wiki-structure pour vérifier les nouvelles conventions (frontmatter, tags, langage des blocs).
-- L'utilisateur évalue Basic Memory (MCP) de son côté. Proposés et en attente : carte mentale générée (Mermaid) + skill de capture « note ça ».
+- Basic Memory écarté (redondant avec MEMORY.md, données sensibles hors GitHub). En attente : carte mentale générée (Mermaid).
 - Idées non lancées : regroupement des chapitres par domaines, redirections, rétroliens, contenu obsolète à revoir.
 
 ## Conventions et pièges connus
