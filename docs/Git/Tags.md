@@ -11,8 +11,12 @@ last_reviewed: 2026-12-11
 ### Gérer les Tags d'un dépôt git
 #### Supprimer tous les Tags "remote"
 
-    git tag | xargs -L 1 | xargs git push origin --delete
+```bash
+git tag | xargs -L 1 | xargs git push origin --delete
+```
 
 #### Supprimer tous les Tags "locaux"
 
-    git tag | xargs -L 1 | xargs git tag --delete
+```bash
+git tag | xargs -L 1 | xargs git tag --delete
+```

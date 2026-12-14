@@ -36,6 +36,7 @@ last_reviewed: 2026-12-11      # date de dernière relecture du contenu
 
 - Extension `.md` ; `.mdx` uniquement si la page utilise du JSX (onglets, composants, `import`). Les encadrés `:::note`, `:::tip`, `:::warning`, `:::danger` fonctionnent en `.md`.
 - Titres de section à partir de `###` (le `title` sert de titre de page).
+- Code toujours en blocs ```` ``` ````, jamais en blocs indentés de 4 espaces (non reconnus par Docusaurus 3, rendus comme du texte).
 - Chaque bloc de code indique son langage : `bash`, `powershell`, `batch`, `python`, `perl`, `hcl`, `yaml`, `json`, `ini`, `systemd`, ou `text` pour une sortie de commande ou un contenu sans coloration.
 - Un langage absent du jeu Prism par défaut doit être ajouté à `prism.additionalLanguages` dans `docusaurus.config.js`.
 

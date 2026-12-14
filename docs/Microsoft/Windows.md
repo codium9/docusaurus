@@ -86,61 +86,38 @@ for /f %%i in ('echo %PATH%\Fichier.txt') do if %%~zi GTR 0 goto error
 
 ### Extension de paramètres (substitution)
 
-   La substitution de paramètres de commandes (%n) a été améliorée. Vous
+La substitution de paramètres de commandes (`%n`) accepte les modificateurs suivants :
 
-   pouvez maintenant utiliser la syntaxe suivante en option :
+```text
+%~1         - étend %1 en supprimant les guillemets (")
+%~f1        - étend %1 en nom de chemin d'accès reconnu
+%~d1        - étend %1 en lettre de lecteur uniquement
+%~p1        - étend %1 en chemin d'accès uniquement
+%~n1        - étend %1 en nom de fichier uniquement
+%~x1        - étend %1 en extension de fichier uniquement
+%~s1        - chemin étendu contenant uniquement des noms courts
+%~a1        - étend %1 en attributs du fichier
+%~t1        - étend %1 en date/heure du fichier
+%~z1        - étend %1 en taille du fichier
+%~$PATH:1   - parcourt les répertoires de la variable d'environnement PATH
+              et étend %1 en nom du premier fichier reconnu trouvé.
+              Si la variable n'est pas définie ou que le fichier n'est pas
+              trouvé, ce modificateur étend en chaîne vide
+```
 
-      %~1         - étend %1 en supprimant les guillemets (")
+Les modificateurs se combinent :
 
-      %~f1        - étend %1 en nom de chemin d'accès reconnu
-
-      %~d1        - étend %1 en lettre de lecteur uniquement
-
-      %~p1        - étend %1 en chemin d'accès uniquement
-
-      %~n1        - étend %1 en nom de fichier uniquement
-
-      %~x1        - étend %1 en extension de fichier uniquement
-
-      %~s1        - chemin étendu contenant uniquement des noms courts
-
-      %~a1        - étend %1 en attributs du fichier
-
-      %~t1        - étend %1 en date/heure du fichier
-
-      %~z1        - étend %1 en taille du fichier
-
-      %~$PATH:1   - parcourt les répertoires de la variable
-
-                     d'environnement PATH et étend %1 en nom du
-
-                     premier fichier reconnu trouvé. Si le nom de la
-
-                     variable d'environnement n'est pas défini ou
-
-                     que le fichier n'est pas trouvé par la recherche,
-
-                     alors ce modificateur étend en chaîne vide
-
-   Vous pouvez combiner les modificateurs pour des résultats composés :
-
-       %~dp1       - étend %1 en lettre de lecteur et chemin d'accès
-
-                      uniquement
-
-       %~nx1       - étend %1 en nom de fichier et extension uniquement
-
-       %~dp$PATH:1 - parcourt les répertoires listés dans la variable
-
-                      d'environnement PATH à la recherche de %1 et étend
-
-                      en lettre de lecteur du premier trouvé.
-
-       %~ftza1     - étend %1 en DIR comme ligne en sortie
+```text
+%~dp1       - étend %1 en lettre de lecteur et chemin d'accès uniquement
+%~nx1       - étend %1 en nom de fichier et extension uniquement
+%~dp$PATH:1 - parcourt les répertoires de PATH à la recherche de %1
+              et étend en lettre de lecteur du premier trouvé
+%~ftza1     - étend %1 en DIR comme ligne en sortie
+```
 
 :::caution
 
-    Dans les exemples ci-dessus %1 et PATH peuvent être remplacés par d'autres valeurs valides. La syntaxe %~ se termine par un numéro d'argument valide. Vous ne pouvez pas utiliser les modificateurs %~ avec %*
+Dans les exemples ci-dessus %1 et PATH peuvent être remplacés par d'autres valeurs valides. La syntaxe %~ se termine par un numéro d'argument valide. Vous ne pouvez pas utiliser les modificateurs %~ avec %*
 
 :::
 
