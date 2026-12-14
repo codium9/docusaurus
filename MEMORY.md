@@ -14,16 +14,17 @@ Conventions détaillées : voir AGENTS.md (versionné, commun à toutes les IA).
 - 2026-12-11 : AGENTS.md versionné pour toutes les IA ; CLAUDE.md (importe AGENTS.md et MEMORY.md).
 - 2026-12-11 : exception à la règle utilisateur, propre à ce projet : CLAUDE.md, MEMORY.md et .claude/ sont versionnés (ne pas les ajouter au .gitignore).
 - 2026-12-11 : pages renommées de .mdx en .md (aucun JSX utilisé ; meilleure compatibilité Obsidian / Basic Memory / outils ; URLs inchangées). .mdx réservé aux pages avec JSX.
+- 2026-12-14 : toutes les fins de ligne converties en LF (23 pages + favicon.svg étaient en CRLF ou mixtes, héritage d'une édition sous Windows) ; .gitattributes `* text=auto eol=lf` pour l'imposer.
+- 2026-12-14 : favicon déclaré dans docusaurus.config.js (absent, d'où l'icône manquante sous Firefox).
 - Skills sauvegardés dans le dépôt privé codium9/skills (perso/ et etagere/), recopie manuelle.
 
 ## État actuel et points en suspens
-- Rien n'est commité : l'utilisateur gère git.
+- L'utilisateur gère git lui-même (commits et push).
 - À faire : faire évoluer le skill wiki-structure pour vérifier les nouvelles conventions (frontmatter, tags, langage des blocs).
 - L'utilisateur évalue Basic Memory (MCP) de son côté. Proposés et en attente : carte mentale générée (Mermaid) + skill de capture « note ça ».
 - Idées non lancées : regroupement des chapitres par domaines, redirections, rétroliens, contenu obsolète à revoir.
 
 ## Conventions et pièges connus
-- Fichiers CRLF mélangés : toute édition doit conserver les fins de ligne du fichier.
 - YAML : une description contenant « : » doit être entre guillemets ; idem pour les descriptions de tags.yml contenant une virgule (mapping en ligne).
 - Un dossier ne contenant qu'une page homonyme (Terraform/Terraform) devient un item "doc" dans la sidebar, pas une catégorie.
 - ugrep (alias grep) ne trouve rien dans les gros HTML minifiés de build/ : utiliser python pour vérifier le rendu.

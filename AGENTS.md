@@ -43,7 +43,7 @@ last_reviewed: 2026-12-11      # date de dernière relecture du contenu
 
 - Un nouveau tag doit d'abord être ajouté à `docs/tags.yml` : sinon le build échoue (`onInlineTags: 'throw'`).
 - Nouveau dossier dans `docs/` : créer son `_category_.json` (`{ "label": "X", "position": N }`) et éviter les positions en double. Vérification : `python3 .claude/skills/wiki-structure/scripts/sync_structure.py docs`.
-- Plusieurs fichiers ont des fins de ligne Windows (CRLF) : conserver celles du fichier modifié.
+- Fins de ligne Unix (LF) uniquement, imposées par `.gitattributes`.
 - Déplacer une page change son URL : vérifier les liens qui pointent vers elle.
 - Archiver une page = la déplacer dans `docs/Archive/` (pas de suppression sans accord).
 - Avant de proposer un changement : `npm run build` doit réussir (les liens cassés font échouer le build).
