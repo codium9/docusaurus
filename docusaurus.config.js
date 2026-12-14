@@ -7,6 +7,7 @@ const config = {
   tagline: 'wiki',
   url: 'https://wiki.xscale.fr',
   baseUrl: '/',
+  favicon: 'favicon.svg',
   organizationName: 'codium9',
   projectName: 'docusaurus',
   trailingSlash: false,
