@@ -55,7 +55,7 @@ const config = {
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       // Le sélecteur de thème remplace le bouton clair/sombre
-      colorMode: { disableSwitch: true, respectPrefersColorScheme: false },
+      colorMode: { defaultMode: 'dark', disableSwitch: true, respectPrefersColorScheme: false },
       navbar: {
         title: '',
         logo: {
